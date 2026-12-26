@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2400&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=INSERT+COIN+TO+START;Frontend+Developer;Building+flood+map+for+the+community;Pixel+games+%26+computer+vision;Always+learning%2C+always+shipping" alt="Typing SVG"/>
 
-<img src="https://img.shields.io/badge/LEVEL-23VLTH-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Level"/>
+<img src="https://img.shields.io/badge/LEVEL-VibeCode%20Senior-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Level"/>
 <img src="https://img.shields.io/badge/CLASS-Physics%20Informatics-0EA5E9?style=for-the-badge" alt="Class"/>
 <img src="https://img.shields.io/badge/QUEST-Ship%20real%20products-F59E0B?style=for-the-badge" alt="Quest"/>
 
