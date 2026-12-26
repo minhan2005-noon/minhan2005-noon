@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Hoang%20Minh%20An&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%F0%9F%8E%AE%20Pixel%20Game%20Maker%20%7C%20Web%20Developer%20%7C%20Computer%20Vision&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20,24&height=320&section=header&text=HOANG%20MINH%20AN&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%F0%9F%8E%AE%20PIXEL%20GAME%20MAKER%20%7C%20VIBECODE%20SENIOR%20%7C%20AI%20BUILDER&descAlignY=60&descSize=19" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2400&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=INSERT+COIN+TO+START;Frontend+Developer;Building+flood+map+for+the+community;Pixel+games+%26+computer+vision;Always+learning%2C+always+shipping" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=600&color=22D3EE&center=true&vCenter=true&width=820&lines=INSERT+COIN+TO+START;LEVEL%3A+VIBECODE+SENIOR;BUILDING+FLOOD+MAP+FOR+THE+COMMUNITY;PIXEL+GAMES+%26+COMPUTER+VISION;AI+%2B+SECURITY+%2B+TESTING" alt="Typing"/>
 
 <img src="https://img.shields.io/badge/LEVEL-VibeCode%20Senior-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Level"/>
 <img src="https://img.shields.io/badge/CLASS-Physics%20Informatics-0EA5E9?style=for-the-badge" alt="Class"/>
 <img src="https://img.shields.io/badge/QUEST-Ship%20real%20products-F59E0B?style=for-the-badge" alt="Quest"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=1800&pause=500&color=F59E0B&center=true&vCenter=true&width=760&lines=%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88+LOADING+PIXEL+WORLD;PRESS+START+TO+BUILD" alt="Loading"/>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=1600&pause=500&color=F59E0B&center=true&vCenter=true&width=820&lines=%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88+LOADING+PIXEL+WORLD;PRESS+START+TO+BUILD" alt="Loading"/>
 
 </div>
 
@@ -16,14 +16,20 @@
 
 Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính. Dự án nổi bật gồm Bản đồ điểm ngập, Tinh Thể Ánh Sáng, Vẽ trong không khí, Fake Job Posting Detection, khóa cửa ESP32-CAM, Lata và MotorCare.
 
-- 🌊 Đang phát triển **Bản đồ điểm ngập do người dân báo** cho môn Phát triển ứng dụng web
+- 🌊 Đang phát triển **Bản đồ điểm ngập do người dân báo**
 - 🕹️ Thích game pixel, nhân vật 2D và thế giới nhỏ tự tay dựng
-- 🧠 Đang học sâu về frontend, kiến trúc hệ thống và học máy ứng dụng
+- 🧠 Học sâu frontend, kiến trúc hệ thống, AI, kiểm thử và bảo mật
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=18&section=header" width="100%"/>
+</div>
 
 ## 🧰 Kỹ năng
 
 <div align="center">
+
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,python,postgres,mongodb,prisma,docker,git,github,vercel,flutter,apple,androidstudio,figma,vscode&perline=8" alt="Skills"/>
+<br/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
 <br/>
 <img src="https://img.shields.io/badge/AI%20%2F%20Machine%20Learning-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI"/>
@@ -42,6 +48,7 @@ Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính
 <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+
 </div>
 
 ## 📊 Thống kê GitHub
@@ -63,5 +70,9 @@ Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính
 | 🏍️ MotorCare | Chăm sóc và theo dõi xe máy, motorcare_egde_ai |
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=GAME%20OVER%3F%20NO%2C%20KEEP%20BUILDING&fontSize=24&fontColor=ffffff&fontAlignY=72" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=1800&pause=600&color=22D3EE&center=true&vCenter=true&width=820&lines=THANKS+FOR+VISITING;SEE+YOU+IN+THE+NEXT+LEVEL" alt="Thanks"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=160&section=footer&text=GAME%20OVER%3F%20NO%2C%20KEEP%20BUILDING&fontSize=28&fontColor=ffffff&fontAlignY=72&animation=twinkling" width="100%"/>
+
 </div>
