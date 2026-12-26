@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Hoang%20Minh%20An&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%F0%9F%8E%AE%20Pixel%20Game%20Maker%20%7C%20Web%20Developer%20%7C%20Computer%20Vision&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Hoang%20Minh%20An&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=%F0%9F%8E%AE%20Pixel%20Game%20Maker%20%7C%20Web%20Developer%20%7C%20Computer%20Vision&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&duration=2400&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=INSERT+COIN+TO+START;Frontend+Developer;Building+flood+map+for+the+community;Pixel+games+%26+computer+vision;Always+learning%2C+always+shipping" alt="Typing SVG"/>
 
 <img src="https://img.shields.io/badge/LEVEL-VibeCode%20Senior-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Level"/>
 <img src="https://img.shields.io/badge/CLASS-Physics%20Informatics-0EA5E9?style=for-the-badge" alt="Class"/>
 <img src="https://img.shields.io/badge/QUEST-Ship%20real%20products-F59E0B?style=for-the-badge" alt="Quest"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=1800&pause=500&color=F59E0B&center=true&vCenter=true&width=760&lines=%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88+LOADING+PIXEL+WORLD;PRESS+START+TO+BUILD" alt="Loading"/>
 
 </div>
 
