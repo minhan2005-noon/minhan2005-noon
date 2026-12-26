@@ -12,7 +12,7 @@
 
 ## 👾 Xin chào, mình là Hoàng Minh Ân
 
-Sinh viên Vật lý Tin học K23, Trường Đại học Khoa học Tự nhiên, ĐHQG TP.HCM. Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính.
+Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính. Dự án nổi bật gồm Bản đồ điểm ngập, Tinh Thể Ánh Sáng, Vẽ trong không khí, Fake Job Posting Detection, khóa cửa ESP32-CAM, Lata và MotorCare.
 
 - 🌊 Đang phát triển **Bản đồ điểm ngập do người dân báo** cho môn Phát triển ứng dụng web
 - 🕹️ Thích game pixel, nhân vật 2D và thế giới nhỏ tự tay dựng
