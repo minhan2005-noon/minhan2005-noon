@@ -21,7 +21,7 @@ Mình xây ứng dụng web, game pixel và các dự án thị giác máy tính
 ## 🧰 Kỹ năng
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,python,postgres,prisma,docker,git,github,vercel,figma,vscode&perline=8" alt="Skills"/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,python,postgres,mongodb,prisma,docker,git,github,vercel,render,flutter,apple,androidstudio,figma,vscode&perline=8" alt="Skills"/>
 </div>
 
 ## 📊 Thống kê GitHub
